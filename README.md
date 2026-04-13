@@ -7,12 +7,30 @@
 </p>
 
 <p align="center">
+  <a href="https://org-karur-datacenter.github.io/SR_Deduplication/"><img src="https://img.shields.io/badge/🌐%20Try%20It%20Online-Live%20App-4f46e5?style=for-the-badge" alt="Try it online"></a>
+  <img src="https://img.shields.io/badge/Python-3.7%2B-blue?style=for-the-badge&logo=python" alt="Python 3.7+">
+  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="MIT License">
+  <img src="https://img.shields.io/badge/No%20API%20Key-Offline-orange?style=for-the-badge" alt="No API Key">
+</p>
+
+<p align="center">
   <a href="#quickstart">Quickstart</a> •
   <a href="#how-it-works">How It Works</a> •
   <a href="#output">Output</a> •
   <a href="#advanced">Advanced</a> •
   <a href="#contributing">Contributing</a>
 </p>
+
+---
+
+## 🌐 Browser Interface — No Install Needed
+
+> **Want to try it right now?** Use the interactive web app — no Python, no terminal, no setup.
+>
+> 👉 **[Launch the Deduplication App](https://org-karur-datacenter.github.io/SR_Deduplication/)**
+>
+> Upload your bibliographic files directly in the browser and get deduplicated results instantly.
+> Works with `.txt`, `.nbib`, `.ris`, `.bib`, `.csv`, `.ciw`, `.enw` — all processed 100% locally in your browser.
 
 ---
 
